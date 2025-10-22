@@ -1,0 +1,7 @@
+{
+  "name": "FlowState AI",
+  "description": "An AI-powered coach to help you enter and maintain a state of deep focus, breaking free from distractions through real-time voice conversations powered by Gemini.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
